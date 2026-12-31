@@ -39,7 +39,7 @@ tag = "v1"
 new_sqlite_classes = ["MailHub"]
 
 [build]
-command = "cd ../mail-vue && pnpm install && pnpm run build && rm -rf ../mail-worker/dist && cp -r dist ../mail-worker/dist"
+command = "cd ../mail-vue && pnpm install && pnpm run build"
 
 [vars]
 domain = ["mail.lumenva.pt"]
